@@ -2,7 +2,6 @@
 
 ### 🔍 Plateforme d'investigation numérique et d'analyse forensique
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Volatility_3-34495E?style=for-the-badge](https://img.shields.io/badge/Volatility_3-34495E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Git_LFS-](https://img.shields.io/badge/Git_LFS-) orange?style=for-the-badge&logo=git&logoColor=white" /> \</p>
 
 ---
 
