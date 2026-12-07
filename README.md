@@ -2,7 +2,12 @@
 
 ### 🔍 Plateforme d'investigation numérique et d'analyse forensique
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/Volatility_3-34495E?style=for-the-badge](https://img.shields.io/badge/Volatility_3-34495E?style=for-the-badge)" alt="Volatility 3" />   \<img src="[https://img.shields.io/badge/PyTSK3-6A5ACD?style=for-the-badge](https://img.shields.io/badge/PyTSK3-6A5ACD?style=for-the-badge)" alt="PyTSK3" />   \<img src="[https://img.shields.io/badge/Git_LFS-0A0A0A?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git_LFS-0A0A0A?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git LFS" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Volatility 3](https://img.shields.io/badge/Volatility_3-34495E?style=for-the-badge)
+![PyTSK3](https://img.shields.io/badge/PyTSK3-6A5ACD?style=for-the-badge)
+![Git LFS](https://img.shields.io/badge/Git_LFS-0A0A0A?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
