@@ -109,3 +109,72 @@ Cette section permet d'examiner les informations relatives à l'environnement r�
 Elle comprend :
 - L'analyse des événements Wi-Fi.
 - L'examen des configurations
+### 🧠 4.7. Memory Dump Analysis
+
+Ce module utilise **Volatility 3** pour examiner les images mémoire compatibles.
+
+Plugins disponibles :
+- `windows.info`
+- `windows.pslist`
+- `windows.pstree`
+- `windows.netscan`
+- `windows.dlllist`
+
+### 💽 4.8. Analyse Disque
+
+Ce module utilise PyTSK3 pour examiner les images disque compatibles.
+
+- Informations générales de l'image.
+- Identification du système de fichiers.
+- Parcours des répertoires et fichiers.
+- Recherche des entrées supprimées lorsque cela est pris en charge.
+
+### 🕒 4.9. Chronologie
+
+Regroupement des événements issus des différentes analyses afin de faciliter leur consultation chronologique.
+
+### 📄 4.10. Génération de rapport
+
+Génération d'un rapport PDF regroupant :
+
+- 📁 Inventaire des preuves.
+- 🔐 Vérification SHA-256.
+- 🧩 Analyse AES.
+- 🌐 Analyse Navigateur.
+- 📡 Analyse Réseau.
+- 🧠 Analyse mémoire.
+- 💽 Analyse disque.
+- 🕒 Chronologie.
+- 🔗 Chaîne de conservation.
+- ✅ Conclusions et limites.
+
+## 🔄 5. Méthodologie générale
+
+1. 📥 Importation des preuves.
+2. 📂 Organisation et inventaire.
+3. 🔐 Vérification de l'intégrité.
+4. 🔍 Exécution des analyses.
+5. 📊 Consultation des résultats.
+6. 📄 Génération du rapport PDF.
+
+## ⚠️ 6. Précautions et limites
+
+ForensicLab est un projet académique destiné à l'apprentissage des techniques d'investigation numérique.
+
+La validité des résultats dépend de la qualité des preuves, de leur compatibilité avec les outils utilisés et de la disponibilité des données nécessaires.
+
+Les fichiers originaux doivent être conservés et les données sensibles protégées.
+
+## 🏁 7. Conclusion
+
+ForensicLab centralise plusieurs opérations essentielles de l'investigation numérique dans une seule application.
+
+Le projet met en pratique différentes notions de cybersécurité, de cryptographie, d'analyse mémoire et d'analyse disque, tout en facilitant la documentation des résultats grâce à la génération de rapports PDF.
+
+---
+
+<p align="center">
+
+🛡️ **FORENSICLAB — Digital Forensics & Cybersecurity**
+
+</p>
